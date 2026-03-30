@@ -1,0 +1,2526 @@
+{
+  "task": {
+    "source": "yandex",
+    "category": "Автосервис",
+    "location": {
+      "country": "RU",
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null
+    },
+    "max_items": 40
+  },
+  "total_found": 39,
+  "items": [
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/ekspert_tekhtsentr/1020572979/?ll=37.419089%2C54.897215&z=17",
+      "name": "Эксперт. Техцентр",
+      "category": "Автосервис",
+      "address": "Калужская ул., 140, Серпухов",
+      "lat": 54.897215,
+      "lon": 37.419089,
+      "legal_name": null,
+      "inn": null,
+      "phones": [],
+      "website": "https://vk.com/serp_expert",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–21:00",
+        "Вторник: 09:00–21:00",
+        "Среда: 09:00–21:00",
+        "Четверг: 09:00–21:00",
+        "Пятница: 09:00–21:00",
+        "Суббота: 09:00–21:00",
+        "Воскресенье: 10:00–18:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 748,
+      "reviews_count": 360,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Эксперт. Техцентр",
+        "parsed_address": "Калужская ул., 140, Серпухов",
+        "parsed_lat": 54.897215,
+        "parsed_lon": 37.419089,
+        "parsed_phones": [],
+        "parsed_website": "https://vk.com/serp_expert",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–21:00",
+          "Вторник: 09:00–21:00",
+          "Среда: 09:00–21:00",
+          "Четверг: 09:00–21:00",
+          "Пятница: 09:00–21:00",
+          "Суббота: 09:00–21:00",
+          "Воскресенье: 10:00–18:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 748,
+        "parsed_reviews_count": 360,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/lion_auto/143462198411/?ll=37.408678%2C54.945350&z=17",
+      "name": "Lion-auto",
+      "category": "Автосервис",
+      "address": "Московское ш., 96И, Серпухов",
+      "lat": 54.94535,
+      "lon": 37.408678,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79254905544"
+      ],
+      "website": "lionautos.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–20:00",
+        "Вторник: 09:00–20:00",
+        "Среда: 09:00–20:00",
+        "Четверг: 09:00–20:00",
+        "Пятница: 09:00–20:00",
+        "Суббота: 09:00–20:00",
+        "Воскресенье: 09:00–20:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 385,
+      "reviews_count": 189,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Lion-auto",
+        "parsed_address": "Московское ш., 96И, Серпухов",
+        "parsed_lat": 54.94535,
+        "parsed_lon": 37.408678,
+        "parsed_phones": [
+          "+79254905544"
+        ],
+        "parsed_website": "lionautos.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–20:00",
+          "Вторник: 09:00–20:00",
+          "Среда: 09:00–20:00",
+          "Четверг: 09:00–20:00",
+          "Пятница: 09:00–20:00",
+          "Суббота: 09:00–20:00",
+          "Воскресенье: 09:00–20:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 385,
+        "parsed_reviews_count": 189,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/avtopersona/55544089767/?ll=37.409568%2C54.948173&z=17",
+      "name": "Автоперсона",
+      "category": "Автосервис",
+      "address": "Московское ш., 106, Серпухов",
+      "lat": 54.948173,
+      "lon": 37.409568,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79060622474"
+      ],
+      "website": "avtopersonaserpuhov.ru",
+      "opening_status": "Закрыто до 08:00",
+      "opening_hours": [
+        "Понедельник: 08:00–19:00",
+        "Вторник: 08:00–19:00",
+        "Среда: 08:00–19:00",
+        "Четверг: 08:00–19:00",
+        "Пятница: 08:00–19:00",
+        "Суббота: 08:00–19:00",
+        "Воскресенье: 08:00–19:00"
+      ],
+      "rating": 4.6,
+      "ratings_count": 32,
+      "reviews_count": 23,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Автоперсона",
+        "parsed_address": "Московское ш., 106, Серпухов",
+        "parsed_lat": 54.948173,
+        "parsed_lon": 37.409568,
+        "parsed_phones": [
+          "+79060622474"
+        ],
+        "parsed_website": "avtopersonaserpuhov.ru",
+        "parsed_opening_status": "Закрыто до 08:00",
+        "parsed_opening_hours": [
+          "Понедельник: 08:00–19:00",
+          "Вторник: 08:00–19:00",
+          "Среда: 08:00–19:00",
+          "Четверг: 08:00–19:00",
+          "Пятница: 08:00–19:00",
+          "Суббота: 08:00–19:00",
+          "Воскресенье: 08:00–19:00"
+        ],
+        "parsed_rating": 4.6,
+        "parsed_ratings_count": 32,
+        "parsed_reviews_count": 23,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/avtokantri/63450459423/?ll=37.408993%2C54.943365&z=17",
+      "name": "Автокантри",
+      "category": "Автосервис",
+      "address": "Московское ш., 98, Серпухов",
+      "lat": 54.943365,
+      "lon": 37.408993,
+      "legal_name": null,
+      "inn": null,
+      "phones": [],
+      "website": "https://vk.com/serpukhovautodiagnose",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–19:00",
+        "Вторник: 09:00–19:00",
+        "Среда: 09:00–19:00",
+        "Четверг: 09:00–19:00",
+        "Пятница: 09:00–19:00",
+        "Суббота: 09:00–19:00",
+        "Воскресенье: Выходной"
+      ],
+      "rating": 4.4,
+      "ratings_count": 127,
+      "reviews_count": 52,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Автокантри",
+        "parsed_address": "Московское ш., 98, Серпухов",
+        "parsed_lat": 54.943365,
+        "parsed_lon": 37.408993,
+        "parsed_phones": [],
+        "parsed_website": "https://vk.com/serpukhovautodiagnose",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–19:00",
+          "Вторник: 09:00–19:00",
+          "Среда: 09:00–19:00",
+          "Четверг: 09:00–19:00",
+          "Пятница: 09:00–19:00",
+          "Суббота: 09:00–19:00",
+          "Воскресенье: Выходной"
+        ],
+        "parsed_rating": 4.4,
+        "parsed_ratings_count": 127,
+        "parsed_reviews_count": 52,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/instayr/1737475715/?ll=37.394584%2C54.930067&z=17",
+      "name": "Инстайр",
+      "category": "Автосервис",
+      "address": "ул. Пушкина, 31, Серпухов",
+      "lat": 54.930067,
+      "lon": 37.394584,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79852711486"
+      ],
+      "website": "instire.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–20:00",
+        "Вторник: 09:00–20:00",
+        "Среда: 09:00–20:00",
+        "Четверг: 09:00–20:00",
+        "Пятница: 09:00–20:00",
+        "Суббота: 09:00–20:00",
+        "Воскресенье: 09:00–20:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 174,
+      "reviews_count": 88,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Инстайр",
+        "parsed_address": "ул. Пушкина, 31, Серпухов",
+        "parsed_lat": 54.930067,
+        "parsed_lon": 37.394584,
+        "parsed_phones": [
+          "+79852711486"
+        ],
+        "parsed_website": "instire.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–20:00",
+          "Вторник: 09:00–20:00",
+          "Среда: 09:00–20:00",
+          "Четверг: 09:00–20:00",
+          "Пятница: 09:00–20:00",
+          "Суббота: 09:00–20:00",
+          "Воскресенье: 09:00–20:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 174,
+        "parsed_reviews_count": 88,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": []
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/akvarium/33842105345/?ll=37.383112%2C54.921655&z=17",
+      "name": "Аквариум",
+      "category": "Автосервис",
+      "address": "ул. Коншиных, 108, Серпухов",
+      "lat": 54.921655,
+      "lon": 37.383112,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79165550545"
+      ],
+      "website": "www.aqauto.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–21:00",
+        "Вторник: 09:00–21:00",
+        "Среда: 09:00–21:00",
+        "Четверг: 09:00–21:00",
+        "Пятница: 09:00–21:00",
+        "Суббота: 09:00–21:00",
+        "Воскресенье: 09:00–21:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 641,
+      "reviews_count": 317,
+      "categories": [
+        "Автосервис",
+        "Автомойка"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Аквариум",
+        "parsed_address": "ул. Коншиных, 108, Серпухов",
+        "parsed_lat": 54.921655,
+        "parsed_lon": 37.383112,
+        "parsed_phones": [
+          "+79165550545"
+        ],
+        "parsed_website": "www.aqauto.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–21:00",
+          "Вторник: 09:00–21:00",
+          "Среда: 09:00–21:00",
+          "Четверг: 09:00–21:00",
+          "Пятница: 09:00–21:00",
+          "Суббота: 09:00–21:00",
+          "Воскресенье: 09:00–21:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 641,
+        "parsed_reviews_count": 317,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис",
+          "Автомойка"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/haval_korsgrupp/243869199992/?ll=37.406737%2C54.936978&z=17",
+      "name": "Haval, КорсГрупп",
+      "category": "Автосервис",
+      "address": "Московское ш., 72, Серпухов",
+      "lat": 54.936978,
+      "lon": 37.406737,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+74958594556"
+      ],
+      "website": "kors-haval.ru",
+      "opening_status": "Закрыто до 08:00",
+      "opening_hours": [
+        "Понедельник: 08:00–20:00",
+        "Вторник: 08:00–20:00",
+        "Среда: 08:00–20:00",
+        "Четверг: 08:00–20:00",
+        "Пятница: 08:00–20:00",
+        "Суббота: 08:00–20:00",
+        "Воскресенье: 08:00–20:00"
+      ],
+      "rating": 4.8,
+      "ratings_count": 377,
+      "reviews_count": 193,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Haval, КорсГрупп",
+        "parsed_address": "Московское ш., 72, Серпухов",
+        "parsed_lat": 54.936978,
+        "parsed_lon": 37.406737,
+        "parsed_phones": [
+          "+74958594556"
+        ],
+        "parsed_website": "kors-haval.ru",
+        "parsed_opening_status": "Закрыто до 08:00",
+        "parsed_opening_hours": [
+          "Понедельник: 08:00–20:00",
+          "Вторник: 08:00–20:00",
+          "Среда: 08:00–20:00",
+          "Четверг: 08:00–20:00",
+          "Пятница: 08:00–20:00",
+          "Суббота: 08:00–20:00",
+          "Воскресенье: 08:00–20:00"
+        ],
+        "parsed_rating": 4.8,
+        "parsed_ratings_count": 377,
+        "parsed_reviews_count": 193,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/kitayana/160820944634/?ll=37.397737%2C54.935612&z=17",
+      "name": "Китаяна",
+      "category": "Автосервис",
+      "address": "Глазовская ул., 24, Серпухов",
+      "lat": 54.935612,
+      "lon": 37.397737,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+74951197622"
+      ],
+      "website": "china-parts.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–21:00",
+        "Вторник: 09:00–21:00",
+        "Среда: 09:00–21:00",
+        "Четверг: 09:00–21:00",
+        "Пятница: 09:00–21:00",
+        "Суббота: 09:00–21:00",
+        "Воскресенье: 09:00–21:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 60,
+      "reviews_count": 47,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Китаяна",
+        "parsed_address": "Глазовская ул., 24, Серпухов",
+        "parsed_lat": 54.935612,
+        "parsed_lon": 37.397737,
+        "parsed_phones": [
+          "+74951197622"
+        ],
+        "parsed_website": "china-parts.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–21:00",
+          "Вторник: 09:00–21:00",
+          "Среда: 09:00–21:00",
+          "Четверг: 09:00–21:00",
+          "Пятница: 09:00–21:00",
+          "Суббота: 09:00–21:00",
+          "Воскресенье: 09:00–21:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 60,
+        "parsed_reviews_count": 47,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/aleksmotors/135768630028/?ll=37.449642%2C54.937314&z=17",
+      "name": "АлексМоторс",
+      "category": "Автосервис",
+      "address": "Серпухов, гаражно-строительный кооператив Энергетик-2, 59",
+      "lat": 54.937314,
+      "lon": 37.449642,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79959193520"
+      ],
+      "website": "aleksmotors.clients.site",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–21:00",
+        "Вторник: 09:00–21:00",
+        "Среда: 09:00–21:00",
+        "Четверг: 09:00–21:00",
+        "Пятница: 09:00–21:00",
+        "Суббота: 09:00–21:00",
+        "Воскресенье: 09:00–21:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 125,
+      "reviews_count": 83,
+      "categories": [
+        "Автосервис",
+        "Ремонт АКПП"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "АлексМоторс",
+        "parsed_address": "Серпухов, гаражно-строительный кооператив Энергетик-2, 59",
+        "parsed_lat": 54.937314,
+        "parsed_lon": 37.449642,
+        "parsed_phones": [
+          "+79959193520"
+        ],
+        "parsed_website": "aleksmotors.clients.site",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–21:00",
+          "Вторник: 09:00–21:00",
+          "Среда: 09:00–21:00",
+          "Четверг: 09:00–21:00",
+          "Пятница: 09:00–21:00",
+          "Суббота: 09:00–21:00",
+          "Воскресенье: 09:00–21:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 125,
+        "parsed_reviews_count": 83,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис",
+          "Ремонт АКПП"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/avtoservis_/1151044632/?ll=37.380762%2C54.931711&z=14",
+      "name": "Автосервис +",
+      "category": "Автосервис",
+      "address": "ул. Химиков, 3, Серпухов",
+      "lat": 54.931711,
+      "lon": 37.380762,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79167100808"
+      ],
+      "website": "ser-plus.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–20:00",
+        "Вторник: 09:00–20:00",
+        "Среда: 09:00–20:00",
+        "Четверг: 09:00–20:00",
+        "Пятница: 09:00–20:00",
+        "Суббота: 09:00–20:00",
+        "Воскресенье: 09:00–20:00"
+      ],
+      "rating": 4.7,
+      "ratings_count": 498,
+      "reviews_count": 203,
+      "categories": [
+        "Автосервис",
+        "Автомойка",
+        "Магазин автозапчастей"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Автосервис +",
+        "parsed_address": "ул. Химиков, 3, Серпухов",
+        "parsed_lat": 54.931711,
+        "parsed_lon": 37.380762,
+        "parsed_phones": [
+          "+79167100808"
+        ],
+        "parsed_website": "ser-plus.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–20:00",
+          "Вторник: 09:00–20:00",
+          "Среда: 09:00–20:00",
+          "Четверг: 09:00–20:00",
+          "Пятница: 09:00–20:00",
+          "Суббота: 09:00–20:00",
+          "Воскресенье: 09:00–20:00"
+        ],
+        "parsed_rating": 4.7,
+        "parsed_ratings_count": 498,
+        "parsed_reviews_count": 203,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис",
+          "Автомойка",
+          "Магазин автозапчастей"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/avtoestet/222970185198/?ll=37.404375%2C54.921014&z=17",
+      "name": "Автоэстет",
+      "category": "Автосервис",
+      "address": "ул. Урицкого, 1, стр. 1, Серпухов",
+      "lat": 54.921014,
+      "lon": 37.404375,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79779705566"
+      ],
+      "website": "avtoestet-1751910378.clients.site",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–20:00",
+        "Вторник: 09:00–20:00",
+        "Среда: 09:00–20:00",
+        "Четверг: 09:00–20:00",
+        "Пятница: 09:00–20:00",
+        "Суббота: 09:00–20:00",
+        "Воскресенье: 09:00–20:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 49,
+      "reviews_count": 39,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Автоэстет",
+        "parsed_address": "ул. Урицкого, 1, стр. 1, Серпухов",
+        "parsed_lat": 54.921014,
+        "parsed_lon": 37.404375,
+        "parsed_phones": [
+          "+79779705566"
+        ],
+        "parsed_website": "avtoestet-1751910378.clients.site",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–20:00",
+          "Вторник: 09:00–20:00",
+          "Среда: 09:00–20:00",
+          "Четверг: 09:00–20:00",
+          "Пятница: 09:00–20:00",
+          "Суббота: 09:00–20:00",
+          "Воскресенье: 09:00–20:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 49,
+        "parsed_reviews_count": 39,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/bereg_avto/13196027663/?ll=37.416611%2C54.941286&z=17",
+      "name": "Берег-Авто",
+      "category": "Автосервис",
+      "address": "Северное ш., 4, Серпухов",
+      "lat": 54.941286,
+      "lon": 37.416611,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79099679348"
+      ],
+      "website": "bereg-avto.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–20:00",
+        "Вторник: 09:00–20:00",
+        "Среда: 09:00–20:00",
+        "Четверг: 09:00–20:00",
+        "Пятница: 09:00–20:00",
+        "Суббота: 09:00–20:00",
+        "Воскресенье: 09:00–20:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 1114,
+      "reviews_count": 605,
+      "categories": [
+        "Автосервис",
+        "Магазин автозапчастей"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Берег-Авто",
+        "parsed_address": "Северное ш., 4, Серпухов",
+        "parsed_lat": 54.941286,
+        "parsed_lon": 37.416611,
+        "parsed_phones": [
+          "+79099679348"
+        ],
+        "parsed_website": "bereg-avto.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–20:00",
+          "Вторник: 09:00–20:00",
+          "Среда: 09:00–20:00",
+          "Четверг: 09:00–20:00",
+          "Пятница: 09:00–20:00",
+          "Суббота: 09:00–20:00",
+          "Воскресенье: 09:00–20:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 1114,
+        "parsed_reviews_count": 605,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис",
+          "Магазин автозапчастей"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/autostart/185125230174/?ll=37.439831%2C54.900777&z=17",
+      "name": "Autostart",
+      "category": "Автосервис",
+      "address": "2-й Полевой пер., 16, Серпухов",
+      "lat": 54.900777,
+      "lon": 37.439831,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79045672283"
+      ],
+      "website": "avtomasterskaya-v-serpuhove.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–19:00",
+        "Вторник: 09:00–19:00",
+        "Среда: 09:00–19:00",
+        "Четверг: 09:00–19:00",
+        "Пятница: 09:00–19:00",
+        "Суббота: 09:00–19:00",
+        "Воскресенье: 09:00–19:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 29,
+      "reviews_count": 26,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Autostart",
+        "parsed_address": "2-й Полевой пер., 16, Серпухов",
+        "parsed_lat": 54.900777,
+        "parsed_lon": 37.439831,
+        "parsed_phones": [
+          "+79045672283"
+        ],
+        "parsed_website": "avtomasterskaya-v-serpuhove.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–19:00",
+          "Вторник: 09:00–19:00",
+          "Среда: 09:00–19:00",
+          "Четверг: 09:00–19:00",
+          "Пятница: 09:00–19:00",
+          "Суббота: 09:00–19:00",
+          "Воскресенье: 09:00–19:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 29,
+        "parsed_reviews_count": 26,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/avtodoktor/82733313169/?ll=37.403225%2C54.914628&z=17",
+      "name": "Автодоктор",
+      "category": "Автосервис",
+      "address": "Тульская ул., 1, корп. 3, Серпухов",
+      "lat": 54.914628,
+      "lon": 37.403225,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79164354008"
+      ],
+      "website": "Alexey V.",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–21:00",
+        "Вторник: 09:00–21:00",
+        "Среда: 09:00–21:00",
+        "Четверг: 09:00–21:00",
+        "Пятница: 09:00–21:00",
+        "Суббота: 09:00–21:00",
+        "Воскресенье: 09:00–21:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 290,
+      "reviews_count": 176,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Автодоктор",
+        "parsed_address": "Тульская ул., 1, корп. 3, Серпухов",
+        "parsed_lat": 54.914628,
+        "parsed_lon": 37.403225,
+        "parsed_phones": [
+          "+79164354008"
+        ],
+        "parsed_website": "Alexey V.",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–21:00",
+          "Вторник: 09:00–21:00",
+          "Среда: 09:00–21:00",
+          "Четверг: 09:00–21:00",
+          "Пятница: 09:00–21:00",
+          "Суббота: 09:00–21:00",
+          "Воскресенье: 09:00–21:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 290,
+        "parsed_reviews_count": 176,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/svoy_servis/34911266467/?ll=37.403755%2C54.914245&z=17",
+      "name": "Свой сервис",
+      "category": "Автосервис",
+      "address": "Тульская ул., 3А/3, Серпухов",
+      "lat": 54.914245,
+      "lon": 37.403755,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79913133252"
+      ],
+      "website": "www.sssauto.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–19:00",
+        "Вторник: 09:00–19:00",
+        "Среда: 09:00–19:00",
+        "Четверг: 09:00–19:00",
+        "Пятница: 09:00–19:00",
+        "Суббота: 09:00–19:00",
+        "Воскресенье: 09:00–19:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 60,
+      "reviews_count": 40,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Свой сервис",
+        "parsed_address": "Тульская ул., 3А/3, Серпухов",
+        "parsed_lat": 54.914245,
+        "parsed_lon": 37.403755,
+        "parsed_phones": [
+          "+79913133252"
+        ],
+        "parsed_website": "www.sssauto.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–19:00",
+          "Вторник: 09:00–19:00",
+          "Среда: 09:00–19:00",
+          "Четверг: 09:00–19:00",
+          "Пятница: 09:00–19:00",
+          "Суббота: 09:00–19:00",
+          "Воскресенье: 09:00–19:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 60,
+        "parsed_reviews_count": 40,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/nemetsavto/98099979238/?ll=37.410070%2C54.912936&z=17",
+      "name": "НемецАВТО",
+      "category": "Автосервис",
+      "address": "ул. Ворошилова, 1, Серпухов",
+      "lat": 54.912936,
+      "lon": 37.41007,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79689530464"
+      ],
+      "website": "nemecavto.com",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–19:00",
+        "Вторник: 09:00–19:00",
+        "Среда: 09:00–19:00",
+        "Четверг: 09:00–19:00",
+        "Пятница: 09:00–19:00",
+        "Суббота: 09:00–19:00",
+        "Воскресенье: 09:00–19:00"
+      ],
+      "rating": 4.9,
+      "ratings_count": 713,
+      "reviews_count": 403,
+      "categories": [
+        "Автосервис",
+        "Магазин автозапчастей"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "НемецАВТО",
+        "parsed_address": "ул. Ворошилова, 1, Серпухов",
+        "parsed_lat": 54.912936,
+        "parsed_lon": 37.41007,
+        "parsed_phones": [
+          "+79689530464"
+        ],
+        "parsed_website": "nemecavto.com",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–19:00",
+          "Вторник: 09:00–19:00",
+          "Среда: 09:00–19:00",
+          "Четверг: 09:00–19:00",
+          "Пятница: 09:00–19:00",
+          "Суббота: 09:00–19:00",
+          "Воскресенье: 09:00–19:00"
+        ],
+        "parsed_rating": 4.9,
+        "parsed_ratings_count": 713,
+        "parsed_reviews_count": 403,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис",
+          "Магазин автозапчастей"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/forsazh/1118356548/?ll=37.465451%2C54.912408&z=17",
+      "name": "Форсаж",
+      "category": "Автосервис",
+      "address": "Московская область, городской округ Серпухов, Борисовское шоссе, 117А",
+      "lat": 54.912408,
+      "lon": 37.465451,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79151902948"
+      ],
+      "website": "forsage-servis.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–21:00",
+        "Вторник: 09:00–21:00",
+        "Среда: 09:00–21:00",
+        "Четверг: 09:00–21:00",
+        "Пятница: 09:00–21:00",
+        "Суббота: 09:00–21:00",
+        "Воскресенье: 09:00–21:00"
+      ],
+      "rating": 4.9,
+      "ratings_count": 506,
+      "reviews_count": 234,
+      "categories": [
+        "Автосервис",
+        "Автомойка"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Форсаж",
+        "parsed_address": "Московская область, городской округ Серпухов, Борисовское шоссе, 117А",
+        "parsed_lat": 54.912408,
+        "parsed_lon": 37.465451,
+        "parsed_phones": [
+          "+79151902948"
+        ],
+        "parsed_website": "forsage-servis.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–21:00",
+          "Вторник: 09:00–21:00",
+          "Среда: 09:00–21:00",
+          "Четверг: 09:00–21:00",
+          "Пятница: 09:00–21:00",
+          "Суббота: 09:00–21:00",
+          "Воскресенье: 09:00–21:00"
+        ],
+        "parsed_rating": 4.9,
+        "parsed_ratings_count": 506,
+        "parsed_reviews_count": 234,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис",
+          "Автомойка"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/frantsavto/1243882190/?ll=37.409081%2C54.912599&z=14",
+      "name": "ФранцАВТО",
+      "category": "Автосервис",
+      "address": "Советская ул., 2, Серпухов",
+      "lat": 54.912599,
+      "lon": 37.409081,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79060636779"
+      ],
+      "website": "serp.francauto.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–19:00",
+        "Вторник: 09:00–19:00",
+        "Среда: 09:00–19:00",
+        "Четверг: 09:00–19:00",
+        "Пятница: 09:00–19:00",
+        "Суббота: 09:00–19:00",
+        "Воскресенье: 09:00–19:00"
+      ],
+      "rating": 4.9,
+      "ratings_count": 1189,
+      "reviews_count": 613,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "ФранцАВТО",
+        "parsed_address": "Советская ул., 2, Серпухов",
+        "parsed_lat": 54.912599,
+        "parsed_lon": 37.409081,
+        "parsed_phones": [
+          "+79060636779"
+        ],
+        "parsed_website": "serp.francauto.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–19:00",
+          "Вторник: 09:00–19:00",
+          "Среда: 09:00–19:00",
+          "Четверг: 09:00–19:00",
+          "Пятница: 09:00–19:00",
+          "Суббота: 09:00–19:00",
+          "Воскресенье: 09:00–19:00"
+        ],
+        "parsed_rating": 4.9,
+        "parsed_ratings_count": 1189,
+        "parsed_reviews_count": 613,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/avto_olimp/88253963306/?ll=37.446718%2C54.914560&z=15",
+      "name": "Авто-Олимп",
+      "category": "Автосервис",
+      "address": "Борисовское ш., 41А, Серпухов",
+      "lat": 54.91456,
+      "lon": 37.446718,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79012585902"
+      ],
+      "website": "avto-olimp-auto.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–20:00",
+        "Вторник: 09:00–20:00",
+        "Среда: 09:00–20:00",
+        "Четверг: 09:00–20:00",
+        "Пятница: 09:00–20:00",
+        "Суббота: 09:00–20:00",
+        "Воскресенье: 09:00–20:00"
+      ],
+      "rating": 4.9,
+      "ratings_count": 316,
+      "reviews_count": 213,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Авто-Олимп",
+        "parsed_address": "Борисовское ш., 41А, Серпухов",
+        "parsed_lat": 54.91456,
+        "parsed_lon": 37.446718,
+        "parsed_phones": [
+          "+79012585902"
+        ],
+        "parsed_website": "avto-olimp-auto.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–20:00",
+          "Вторник: 09:00–20:00",
+          "Среда: 09:00–20:00",
+          "Четверг: 09:00–20:00",
+          "Пятница: 09:00–20:00",
+          "Суббота: 09:00–20:00",
+          "Воскресенье: 09:00–20:00"
+        ],
+        "parsed_rating": 4.9,
+        "parsed_ratings_count": 316,
+        "parsed_reviews_count": 213,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/aziyamiks/113976315851/?ll=37.408409%2C54.912915&z=17",
+      "name": "АзияМикс",
+      "category": "Автосервис",
+      "address": "Советская ул., 2А, Серпухов",
+      "lat": 54.912915,
+      "lon": 37.408409,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79651871687"
+      ],
+      "website": "www.asia-mix.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–19:00",
+        "Вторник: 09:00–19:00",
+        "Среда: 09:00–19:00",
+        "Четверг: 09:00–19:00",
+        "Пятница: 09:00–19:00",
+        "Суббота: 09:00–19:00",
+        "Воскресенье: 09:00–19:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 668,
+      "reviews_count": 438,
+      "categories": [
+        "Автосервис",
+        "Магазин автозапчастей"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "АзияМикс",
+        "parsed_address": "Советская ул., 2А, Серпухов",
+        "parsed_lat": 54.912915,
+        "parsed_lon": 37.408409,
+        "parsed_phones": [
+          "+79651871687"
+        ],
+        "parsed_website": "www.asia-mix.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–19:00",
+          "Вторник: 09:00–19:00",
+          "Среда: 09:00–19:00",
+          "Четверг: 09:00–19:00",
+          "Пятница: 09:00–19:00",
+          "Суббота: 09:00–19:00",
+          "Воскресенье: 09:00–19:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 668,
+        "parsed_reviews_count": 438,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис",
+          "Магазин автозапчастей"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/check_avto/141712536728/?ll=37.408211%2C54.938416&z=17",
+      "name": "Check-Авто",
+      "category": "Автосервис",
+      "address": "Московское ш., 82А, Серпухов",
+      "lat": 54.938416,
+      "lon": 37.408211,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79933699631"
+      ],
+      "website": "https://t.me/check_avto_serp",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–20:00",
+        "Вторник: 09:00–20:00",
+        "Среда: 09:00–20:00",
+        "Четверг: 09:00–20:00",
+        "Пятница: 09:00–20:00",
+        "Суббота: 09:00–20:00",
+        "Воскресенье: Выходной"
+      ],
+      "rating": 5.0,
+      "ratings_count": 230,
+      "reviews_count": 106,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Check-Авто",
+        "parsed_address": "Московское ш., 82А, Серпухов",
+        "parsed_lat": 54.938416,
+        "parsed_lon": 37.408211,
+        "parsed_phones": [
+          "+79933699631"
+        ],
+        "parsed_website": "https://t.me/check_avto_serp",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–20:00",
+          "Вторник: 09:00–20:00",
+          "Среда: 09:00–20:00",
+          "Четверг: 09:00–20:00",
+          "Пятница: 09:00–20:00",
+          "Суббота: 09:00–20:00",
+          "Воскресенье: Выходной"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 230,
+        "parsed_reviews_count": 106,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/sitiavto/1260701602/?ll=37.410960%2C54.919694&z=13",
+      "name": "Ситиавто",
+      "category": "Автосервис",
+      "address": "Московская область, Серпухов",
+      "lat": 54.919694,
+      "lon": 37.41096,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79265304530"
+      ],
+      "website": "scityauto.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–19:00",
+        "Вторник: 09:00–19:00",
+        "Среда: 09:00–19:00",
+        "Четверг: 09:00–19:00",
+        "Пятница: 09:00–19:00",
+        "Суббота: 09:00–18:00",
+        "Воскресенье: 09:00–18:00"
+      ],
+      "rating": 4.3,
+      "ratings_count": 428,
+      "reviews_count": 170,
+      "categories": [
+        "Автосервис",
+        "Автомойка"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Ситиавто",
+        "parsed_address": "Московская область, Серпухов",
+        "parsed_lat": 54.919694,
+        "parsed_lon": 37.41096,
+        "parsed_phones": [
+          "+79265304530"
+        ],
+        "parsed_website": "scityauto.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–19:00",
+          "Вторник: 09:00–19:00",
+          "Среда: 09:00–19:00",
+          "Четверг: 09:00–19:00",
+          "Пятница: 09:00–19:00",
+          "Суббота: 09:00–18:00",
+          "Воскресенье: 09:00–18:00"
+        ],
+        "parsed_rating": 4.3,
+        "parsed_ratings_count": 428,
+        "parsed_reviews_count": 170,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис",
+          "Автомойка"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/koreyaavto_gm/103498103956/?ll=37.361835%2C54.912025&z=15",
+      "name": "КореяАВТО + Gm",
+      "category": "Автосервис",
+      "address": "ул. Екатерины Дашковой, 15Д, Серпухов",
+      "lat": 54.912025,
+      "lon": 37.361835,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79772935489"
+      ],
+      "website": "korejaavto-gm.clients.site",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–19:00",
+        "Вторник: 09:00–19:00",
+        "Среда: 09:00–19:00",
+        "Четверг: 09:00–19:00",
+        "Пятница: 09:00–19:00",
+        "Суббота: 09:00–19:00",
+        "Воскресенье: Выходной"
+      ],
+      "rating": 4.9,
+      "ratings_count": 360,
+      "reviews_count": 162,
+      "categories": [
+        "Автосервис",
+        "Магазин автозапчастей"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "КореяАВТО + Gm",
+        "parsed_address": "ул. Екатерины Дашковой, 15Д, Серпухов",
+        "parsed_lat": 54.912025,
+        "parsed_lon": 37.361835,
+        "parsed_phones": [
+          "+79772935489"
+        ],
+        "parsed_website": "korejaavto-gm.clients.site",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–19:00",
+          "Вторник: 09:00–19:00",
+          "Среда: 09:00–19:00",
+          "Четверг: 09:00–19:00",
+          "Пятница: 09:00–19:00",
+          "Суббота: 09:00–19:00",
+          "Воскресенье: Выходной"
+        ],
+        "parsed_rating": 4.9,
+        "parsed_ratings_count": 360,
+        "parsed_reviews_count": 162,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис",
+          "Магазин автозапчастей"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/avtoservis_888/22319655046/?ll=37.497050%2C54.892258&z=10",
+      "name": "Автосервис 888",
+      "category": "Автосервис",
+      "address": "Московская область, городской округ Серпухов",
+      "lat": 54.892258,
+      "lon": 37.49705,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79377184888"
+      ],
+      "website": "Сергей У.",
+      "opening_status": "Закрыто до 08:00",
+      "opening_hours": [
+        "Понедельник: 08:00–19:00",
+        "Вторник: 08:00–19:00",
+        "Среда: 08:00–19:00",
+        "Четверг: 08:00–19:00",
+        "Пятница: 08:00–19:00",
+        "Суббота: 08:00–19:00",
+        "Воскресенье: 08:00–19:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 31,
+      "reviews_count": 30,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Автосервис 888",
+        "parsed_address": "Московская область, городской округ Серпухов",
+        "parsed_lat": 54.892258,
+        "parsed_lon": 37.49705,
+        "parsed_phones": [
+          "+79377184888"
+        ],
+        "parsed_website": "Сергей У.",
+        "parsed_opening_status": "Закрыто до 08:00",
+        "parsed_opening_hours": [
+          "Понедельник: 08:00–19:00",
+          "Вторник: 08:00–19:00",
+          "Среда: 08:00–19:00",
+          "Четверг: 08:00–19:00",
+          "Пятница: 08:00–19:00",
+          "Суббота: 08:00–19:00",
+          "Воскресенье: 08:00–19:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 31,
+        "parsed_reviews_count": 30,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/avto_voskhod/12563606645/?ll=37.364023%2C54.925235&z=17",
+      "name": "Авто Voskhod",
+      "category": "Автосервис",
+      "address": "Западная ул., 16А, Серпухов",
+      "lat": 54.925235,
+      "lon": 37.364023,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79263726843"
+      ],
+      "website": "https://ya.ru/",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–20:00",
+        "Вторник: 09:00–20:00",
+        "Среда: 09:00–20:00",
+        "Четверг: 09:00–20:00",
+        "Пятница: 09:00–20:00",
+        "Суббота: 09:00–20:00",
+        "Воскресенье: 09:00–20:00"
+      ],
+      "rating": 4.5,
+      "ratings_count": 11,
+      "reviews_count": 8,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Авто Voskhod",
+        "parsed_address": "Западная ул., 16А, Серпухов",
+        "parsed_lat": 54.925235,
+        "parsed_lon": 37.364023,
+        "parsed_phones": [
+          "+79263726843"
+        ],
+        "parsed_website": "https://ya.ru/",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–20:00",
+          "Вторник: 09:00–20:00",
+          "Среда: 09:00–20:00",
+          "Четверг: 09:00–20:00",
+          "Пятница: 09:00–20:00",
+          "Суббота: 09:00–20:00",
+          "Воскресенье: 09:00–20:00"
+        ],
+        "parsed_rating": 4.5,
+        "parsed_ratings_count": 11,
+        "parsed_reviews_count": 8,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/fit_service/193742647505/?ll=37.452938%2C54.913696&z=17",
+      "name": "Fit Service",
+      "category": "Автосервис",
+      "address": "Окское ш., 6, Серпухов",
+      "lat": 54.913696,
+      "lon": 37.452938,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79672596276"
+      ],
+      "website": "serpukhov.fitauto.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–21:00",
+        "Вторник: 09:00–21:00",
+        "Среда: 09:00–21:00",
+        "Четверг: 09:00–21:00",
+        "Пятница: 09:00–21:00",
+        "Суббота: 09:00–21:00",
+        "Воскресенье: 09:00–21:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 386,
+      "reviews_count": 269,
+      "categories": [
+        "Автосервис",
+        "Магазин автозапчастей"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Fit Service",
+        "parsed_address": "Окское ш., 6, Серпухов",
+        "parsed_lat": 54.913696,
+        "parsed_lon": 37.452938,
+        "parsed_phones": [
+          "+79672596276"
+        ],
+        "parsed_website": "serpukhov.fitauto.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–21:00",
+          "Вторник: 09:00–21:00",
+          "Среда: 09:00–21:00",
+          "Четверг: 09:00–21:00",
+          "Пятница: 09:00–21:00",
+          "Суббота: 09:00–21:00",
+          "Воскресенье: 09:00–21:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 386,
+        "parsed_reviews_count": 269,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис",
+          "Магазин автозапчастей"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/koreana/113586282531/?ll=37.397737%2C54.935612&z=17",
+      "name": "Кореана",
+      "category": "Автосервис",
+      "address": "Глазовская ул., 24, Серпухов",
+      "lat": 54.935612,
+      "lon": 37.397737,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+74951197482"
+      ],
+      "website": "koreanaparts.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–21:00",
+        "Вторник: 09:00–21:00",
+        "Среда: 09:00–21:00",
+        "Четверг: 09:00–21:00",
+        "Пятница: 09:00–21:00",
+        "Суббота: 09:00–21:00",
+        "Воскресенье: 09:00–21:00"
+      ],
+      "rating": 4.9,
+      "ratings_count": 170,
+      "reviews_count": 125,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Кореана",
+        "parsed_address": "Глазовская ул., 24, Серпухов",
+        "parsed_lat": 54.935612,
+        "parsed_lon": 37.397737,
+        "parsed_phones": [
+          "+74951197482"
+        ],
+        "parsed_website": "koreanaparts.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–21:00",
+          "Вторник: 09:00–21:00",
+          "Среда: 09:00–21:00",
+          "Четверг: 09:00–21:00",
+          "Пятница: 09:00–21:00",
+          "Суббота: 09:00–21:00",
+          "Воскресенье: 09:00–21:00"
+        ],
+        "parsed_rating": 4.9,
+        "parsed_ratings_count": 170,
+        "parsed_reviews_count": 125,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/avtoservis/156290078246/?ll=37.409127%2C54.911468&z=14",
+      "name": "Автосервис",
+      "category": "Автосервис",
+      "address": "ул. Аристова, 1, корп. 2, Серпухов",
+      "lat": 54.911468,
+      "lon": 37.409127,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79639900330"
+      ],
+      "website": "https://ya.ru/",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–19:00",
+        "Вторник: 09:00–19:00",
+        "Среда: 09:00–19:00",
+        "Четверг: 09:00–19:00",
+        "Пятница: 09:00–19:00",
+        "Суббота: 09:00–19:00",
+        "Воскресенье: Выходной"
+      ],
+      "rating": 4.9,
+      "ratings_count": 34,
+      "reviews_count": 20,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Автосервис",
+        "parsed_address": "ул. Аристова, 1, корп. 2, Серпухов",
+        "parsed_lat": 54.911468,
+        "parsed_lon": 37.409127,
+        "parsed_phones": [
+          "+79639900330"
+        ],
+        "parsed_website": "https://ya.ru/",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–19:00",
+          "Вторник: 09:00–19:00",
+          "Среда: 09:00–19:00",
+          "Четверг: 09:00–19:00",
+          "Пятница: 09:00–19:00",
+          "Суббота: 09:00–19:00",
+          "Воскресенье: Выходной"
+        ],
+        "parsed_rating": 4.9,
+        "parsed_ratings_count": 34,
+        "parsed_reviews_count": 20,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/avetyan/12362086527/?ll=37.448427%2C54.913259&z=14",
+      "name": "Аветян",
+      "category": "Автосервис",
+      "address": "Московская область, Серпухов, Борисовское шоссе",
+      "lat": 54.913259,
+      "lon": 37.448427,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79918888809"
+      ],
+      "website": "https://ya.ru/",
+      "opening_status": "Круглосуточно",
+      "opening_hours": [
+        "Понедельник: Круглосуточно",
+        "Вторник: Круглосуточно",
+        "Среда: Круглосуточно",
+        "Четверг: Круглосуточно",
+        "Пятница: Круглосуточно",
+        "Суббота: Круглосуточно",
+        "Воскресенье: Круглосуточно"
+      ],
+      "rating": 5.0,
+      "ratings_count": 322,
+      "reviews_count": 165,
+      "categories": [
+        "Автосервис",
+        "Автомойка",
+        "Магазин автозапчастей"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Аветян",
+        "parsed_address": "Московская область, Серпухов, Борисовское шоссе",
+        "parsed_lat": 54.913259,
+        "parsed_lon": 37.448427,
+        "parsed_phones": [
+          "+79918888809"
+        ],
+        "parsed_website": "https://ya.ru/",
+        "parsed_opening_status": "Круглосуточно",
+        "parsed_opening_hours": [
+          "Понедельник: Круглосуточно",
+          "Вторник: Круглосуточно",
+          "Среда: Круглосуточно",
+          "Четверг: Круглосуточно",
+          "Пятница: Круглосуточно",
+          "Суббота: Круглосуточно",
+          "Воскресенье: Круглосуточно"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 322,
+        "parsed_reviews_count": 165,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис",
+          "Автомойка",
+          "Магазин автозапчастей"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/gruzovoy_avtoservis/231672525398/?ll=37.409280%2C54.938617&z=17",
+      "name": "Грузовой автосервис",
+      "category": "Автосервис",
+      "address": "Московское ш., 84А, Серпухов",
+      "lat": 54.938617,
+      "lon": 37.40928,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79295175809"
+      ],
+      "website": "max.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–18:00",
+        "Вторник: 09:00–18:00",
+        "Среда: 09:00–18:00",
+        "Четверг: 09:00–18:00",
+        "Пятница: 09:00–18:00",
+        "Суббота: Выходной",
+        "Воскресенье: Выходной"
+      ],
+      "rating": 4.3,
+      "ratings_count": 15,
+      "reviews_count": 3,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Грузовой автосервис",
+        "parsed_address": "Московское ш., 84А, Серпухов",
+        "parsed_lat": 54.938617,
+        "parsed_lon": 37.40928,
+        "parsed_phones": [
+          "+79295175809"
+        ],
+        "parsed_website": "max.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–18:00",
+          "Вторник: 09:00–18:00",
+          "Среда: 09:00–18:00",
+          "Четверг: 09:00–18:00",
+          "Пятница: 09:00–18:00",
+          "Суббота: Выходной",
+          "Воскресенье: Выходной"
+        ],
+        "parsed_rating": 4.3,
+        "parsed_ratings_count": 15,
+        "parsed_reviews_count": 3,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/garage/148906405567/?ll=37.410960%2C54.919694&z=13",
+      "name": "Garage",
+      "category": "Автосервис",
+      "address": "Московская область, Серпухов",
+      "lat": 54.919694,
+      "lon": 37.41096,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79256162674"
+      ],
+      "website": "https://t.me/egorr_887",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–22:00",
+        "Вторник: 09:00–22:00",
+        "Среда: 09:00–22:00",
+        "Четверг: 09:00–22:00",
+        "Пятница: 09:00–22:00",
+        "Суббота: 09:00–22:00",
+        "Воскресенье: 09:00–22:00"
+      ],
+      "rating": 4.4,
+      "ratings_count": 8,
+      "reviews_count": 8,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Garage",
+        "parsed_address": "Московская область, Серпухов",
+        "parsed_lat": 54.919694,
+        "parsed_lon": 37.41096,
+        "parsed_phones": [
+          "+79256162674"
+        ],
+        "parsed_website": "https://t.me/egorr_887",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–22:00",
+          "Вторник: 09:00–22:00",
+          "Среда: 09:00–22:00",
+          "Четверг: 09:00–22:00",
+          "Пятница: 09:00–22:00",
+          "Суббота: 09:00–22:00",
+          "Воскресенье: 09:00–22:00"
+        ],
+        "parsed_rating": 4.4,
+        "parsed_ratings_count": 8,
+        "parsed_reviews_count": 8,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/m_tekh_servis/13096978476/?ll=37.452938%2C54.913696&z=17",
+      "name": "М-Тех сервис",
+      "category": "Автосервис",
+      "address": "Окское ш., 6, Серпухов",
+      "lat": 54.913696,
+      "lon": 37.452938,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79261466922"
+      ],
+      "website": "Дмитрий П.",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–21:00",
+        "Вторник: 09:00–21:00",
+        "Среда: 09:00–21:00",
+        "Четверг: 09:00–21:00",
+        "Пятница: 09:00–21:00",
+        "Суббота: 09:00–21:00",
+        "Воскресенье: 09:00–21:00"
+      ],
+      "rating": 4.7,
+      "ratings_count": 73,
+      "reviews_count": 51,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "М-Тех сервис",
+        "parsed_address": "Окское ш., 6, Серпухов",
+        "parsed_lat": 54.913696,
+        "parsed_lon": 37.452938,
+        "parsed_phones": [
+          "+79261466922"
+        ],
+        "parsed_website": "Дмитрий П.",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–21:00",
+          "Вторник: 09:00–21:00",
+          "Среда: 09:00–21:00",
+          "Четверг: 09:00–21:00",
+          "Пятница: 09:00–21:00",
+          "Суббота: 09:00–21:00",
+          "Воскресенье: 09:00–21:00"
+        ],
+        "parsed_rating": 4.7,
+        "parsed_ratings_count": 73,
+        "parsed_reviews_count": 51,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/mv_servis/1261394188/?ll=37.407758%2C54.922846&z=14",
+      "name": "MV-servis",
+      "category": "Автосервис",
+      "address": "1-я Московская ул., 44, корп. 15, Серпухов",
+      "lat": 54.922846,
+      "lon": 37.407758,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79266236939"
+      ],
+      "website": "https://ya.ru/",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–18:00",
+        "Вторник: 09:00–18:00",
+        "Среда: 09:00–18:00",
+        "Четверг: 09:00–18:00",
+        "Пятница: 09:00–18:00",
+        "Суббота: 09:00–17:00",
+        "Воскресенье: Выходной"
+      ],
+      "rating": 4.3,
+      "ratings_count": 61,
+      "reviews_count": 29,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "MV-servis",
+        "parsed_address": "1-я Московская ул., 44, корп. 15, Серпухов",
+        "parsed_lat": 54.922846,
+        "parsed_lon": 37.407758,
+        "parsed_phones": [
+          "+79266236939"
+        ],
+        "parsed_website": "https://ya.ru/",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–18:00",
+          "Вторник: 09:00–18:00",
+          "Среда: 09:00–18:00",
+          "Четверг: 09:00–18:00",
+          "Пятница: 09:00–18:00",
+          "Суббота: 09:00–17:00",
+          "Воскресенье: Выходной"
+        ],
+        "parsed_rating": 4.3,
+        "parsed_ratings_count": 61,
+        "parsed_reviews_count": 29,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/avtokompleks_pribambas/1042571200/?ll=37.411799%2C54.917594&z=15",
+      "name": "Автокомплекс Прибамбас",
+      "category": "Автосервис",
+      "address": "1-я Московская ул., 28/10, Серпухов",
+      "lat": 54.917594,
+      "lon": 37.411799,
+      "legal_name": null,
+      "inn": null,
+      "phones": [],
+      "website": "pribambas-serp.ru",
+      "opening_status": "Закрыто до 08:00",
+      "opening_hours": [
+        "Понедельник: 08:00–20:00",
+        "Вторник: 08:00–20:00",
+        "Среда: 08:00–20:00",
+        "Четверг: 08:00–20:00",
+        "Пятница: 08:00–20:00",
+        "Суббота: 08:00–20:00",
+        "Воскресенье: 08:00–20:00"
+      ],
+      "rating": 4.9,
+      "ratings_count": 1718,
+      "reviews_count": 607,
+      "categories": [
+        "Автосервис",
+        "Магазин автозапчастей"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Автокомплекс Прибамбас",
+        "parsed_address": "1-я Московская ул., 28/10, Серпухов",
+        "parsed_lat": 54.917594,
+        "parsed_lon": 37.411799,
+        "parsed_phones": [],
+        "parsed_website": "pribambas-serp.ru",
+        "parsed_opening_status": "Закрыто до 08:00",
+        "parsed_opening_hours": [
+          "Понедельник: 08:00–20:00",
+          "Вторник: 08:00–20:00",
+          "Среда: 08:00–20:00",
+          "Четверг: 08:00–20:00",
+          "Пятница: 08:00–20:00",
+          "Суббота: 08:00–20:00",
+          "Воскресенье: 08:00–20:00"
+        ],
+        "parsed_rating": 4.9,
+        "parsed_ratings_count": 1718,
+        "parsed_reviews_count": 607,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис",
+          "Магазин автозапчастей"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/avtoprestizh/83367297212/?ll=37.405614%2C54.923793&z=14",
+      "name": "Автопрестиж",
+      "category": "Автосервис",
+      "address": "1-я Московская ул., 44А, Серпухов",
+      "lat": 54.923793,
+      "lon": 37.405614,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79264814252"
+      ],
+      "website": "https://ya.ru/",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–20:00",
+        "Вторник: 09:00–20:00",
+        "Среда: 09:00–20:00",
+        "Четверг: 09:00–20:00",
+        "Пятница: 09:00–20:00",
+        "Суббота: 09:00–20:00",
+        "Воскресенье: 09:00–20:00"
+      ],
+      "rating": 4.3,
+      "ratings_count": 42,
+      "reviews_count": 18,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Автопрестиж",
+        "parsed_address": "1-я Московская ул., 44А, Серпухов",
+        "parsed_lat": 54.923793,
+        "parsed_lon": 37.405614,
+        "parsed_phones": [
+          "+79264814252"
+        ],
+        "parsed_website": "https://ya.ru/",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–20:00",
+          "Вторник: 09:00–20:00",
+          "Среда: 09:00–20:00",
+          "Четверг: 09:00–20:00",
+          "Пятница: 09:00–20:00",
+          "Суббота: 09:00–20:00",
+          "Воскресенье: 09:00–20:00"
+        ],
+        "parsed_rating": 4.3,
+        "parsed_ratings_count": 42,
+        "parsed_reviews_count": 18,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/u_sashi_zolotogo/1859021963/?ll=37.399524%2C54.922622&z=14",
+      "name": "У Саши Золотого",
+      "category": "Автосервис",
+      "address": "Ситценабивная ул., 33Б, Серпухов",
+      "lat": 54.922622,
+      "lon": 37.399524,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79037326677"
+      ],
+      "website": "Алексей К.",
+      "opening_status": "Круглосуточно",
+      "opening_hours": [
+        "Понедельник: Круглосуточно",
+        "Вторник: Круглосуточно",
+        "Среда: Круглосуточно",
+        "Четверг: Круглосуточно",
+        "Пятница: Круглосуточно",
+        "Суббота: Круглосуточно",
+        "Воскресенье: Круглосуточно"
+      ],
+      "rating": 4.3,
+      "ratings_count": 62,
+      "reviews_count": 26,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "У Саши Золотого",
+        "parsed_address": "Ситценабивная ул., 33Б, Серпухов",
+        "parsed_lat": 54.922622,
+        "parsed_lon": 37.399524,
+        "parsed_phones": [
+          "+79037326677"
+        ],
+        "parsed_website": "Алексей К.",
+        "parsed_opening_status": "Круглосуточно",
+        "parsed_opening_hours": [
+          "Понедельник: Круглосуточно",
+          "Вторник: Круглосуточно",
+          "Среда: Круглосуточно",
+          "Четверг: Круглосуточно",
+          "Пятница: Круглосуточно",
+          "Суббота: Круглосуточно",
+          "Воскресенье: Круглосуточно"
+        ],
+        "parsed_rating": 4.3,
+        "parsed_ratings_count": 62,
+        "parsed_reviews_count": 26,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/kuzmich_avto/221562976359/?ll=37.409468%2C54.911766&z=17",
+      "name": "Кузьмич Авто",
+      "category": "Автосервис",
+      "address": "ул. Аристова, 1А, Серпухов",
+      "lat": 54.911766,
+      "lon": 37.409468,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79998765441"
+      ],
+      "website": "kuzmich-avto.ru",
+      "opening_status": "Закрыто до 09:00",
+      "opening_hours": [
+        "Понедельник: 09:00–19:00",
+        "Вторник: 09:00–19:00",
+        "Среда: 09:00–19:00",
+        "Четверг: 09:00–19:00",
+        "Пятница: 09:00–19:00",
+        "Суббота: 09:00–19:00",
+        "Воскресенье: 09:00–19:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 52,
+      "reviews_count": 40,
+      "categories": [
+        "Автосервис",
+        "Автомойка"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Кузьмич Авто",
+        "parsed_address": "ул. Аристова, 1А, Серпухов",
+        "parsed_lat": 54.911766,
+        "parsed_lon": 37.409468,
+        "parsed_phones": [
+          "+79998765441"
+        ],
+        "parsed_website": "kuzmich-avto.ru",
+        "parsed_opening_status": "Закрыто до 09:00",
+        "parsed_opening_hours": [
+          "Понедельник: 09:00–19:00",
+          "Вторник: 09:00–19:00",
+          "Среда: 09:00–19:00",
+          "Четверг: 09:00–19:00",
+          "Пятница: 09:00–19:00",
+          "Суббота: 09:00–19:00",
+          "Воскресенье: 09:00–19:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 52,
+        "parsed_reviews_count": 40,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис",
+          "Автомойка"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/lider_avto/242764443408/?ll=37.362280%2C54.910762&z=17",
+      "name": "Лидер Авто",
+      "category": "Автосервис",
+      "address": "ул. Екатерины Дашковой, 15, Серпухов",
+      "lat": 54.910762,
+      "lon": 37.36228,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+74957205273"
+      ],
+      "website": "лидерауто.рф",
+      "opening_status": "Закрыто до 08:30",
+      "opening_hours": [
+        "Понедельник: 08:30–17:00",
+        "Вторник: 08:30–17:00",
+        "Среда: 08:30–17:00",
+        "Четверг: 08:30–17:00",
+        "Пятница: 08:30–17:00",
+        "Суббота: 08:30–17:00",
+        "Воскресенье: 08:30–17:00"
+      ],
+      "rating": 4.9,
+      "ratings_count": 78,
+      "reviews_count": 47,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Лидер Авто",
+        "parsed_address": "ул. Екатерины Дашковой, 15, Серпухов",
+        "parsed_lat": 54.910762,
+        "parsed_lon": 37.36228,
+        "parsed_phones": [
+          "+74957205273"
+        ],
+        "parsed_website": "лидерауто.рф",
+        "parsed_opening_status": "Закрыто до 08:30",
+        "parsed_opening_hours": [
+          "Понедельник: 08:30–17:00",
+          "Вторник: 08:30–17:00",
+          "Среда: 08:30–17:00",
+          "Четверг: 08:30–17:00",
+          "Пятница: 08:30–17:00",
+          "Суббота: 08:30–17:00",
+          "Воскресенье: 08:30–17:00"
+        ],
+        "parsed_rating": 4.9,
+        "parsed_ratings_count": 78,
+        "parsed_reviews_count": 47,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    },
+    {
+      "source": "yandex",
+      "source_place_id": null,
+      "url": "https://yandex.ru/maps/org/kulibin_garazh/185278626648/?ll=37.463009%2C54.912630&z=17",
+      "name": "Кулибин Гараж",
+      "category": "Автосервис",
+      "address": "Московская область, городской округ Серпухов, Борисовское шоссе, 117Б",
+      "lat": 54.91263,
+      "lon": 37.463009,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79152981258"
+      ],
+      "website": "https://t.me/kulibingarag",
+      "opening_status": "Закрыто до 10:00",
+      "opening_hours": [
+        "Понедельник: 10:00–21:00",
+        "Вторник: 10:00–21:00",
+        "Среда: 10:00–21:00",
+        "Четверг: 10:00–21:00",
+        "Пятница: 10:00–21:00",
+        "Суббота: 10:00–21:00",
+        "Воскресенье: 10:00–21:00"
+      ],
+      "rating": 4.6,
+      "ratings_count": 33,
+      "reviews_count": 14,
+      "categories": [
+        "Автосервис"
+      ],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Кулибин Гараж",
+        "parsed_address": "Московская область, городской округ Серпухов, Борисовское шоссе, 117Б",
+        "parsed_lat": 54.91263,
+        "parsed_lon": 37.463009,
+        "parsed_phones": [
+          "+79152981258"
+        ],
+        "parsed_website": "https://t.me/kulibingarag",
+        "parsed_opening_status": "Закрыто до 10:00",
+        "parsed_opening_hours": [
+          "Понедельник: 10:00–21:00",
+          "Вторник: 10:00–21:00",
+          "Среда: 10:00–21:00",
+          "Четверг: 10:00–21:00",
+          "Пятница: 10:00–21:00",
+          "Суббота: 10:00–21:00",
+          "Воскресенье: 10:00–21:00"
+        ],
+        "parsed_rating": 4.6,
+        "parsed_ratings_count": 33,
+        "parsed_reviews_count": 14,
+        "parsed_legal_name": null,
+        "parsed_inn": null,
+        "parsed_categories": [
+          "Автосервис"
+        ]
+      }
+    }
+  ]
+}

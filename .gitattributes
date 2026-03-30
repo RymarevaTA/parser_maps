@@ -1,0 +1,11 @@
+*.sh text eol=lf
+*.py text
+*.json text
+*.yml text
+*.yaml text
+*.md text
+*.txt text
+*.lock text
+*.png binary
+*.jpg binary
+*.whl binary

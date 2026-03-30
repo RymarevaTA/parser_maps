@@ -1,0 +1,32 @@
+services:
+  parser-yandex:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: parser-yandex
+    environment:
+      SOURCE: yandex
+      CATEGORY: ${CATEGORY}
+      REGION: ${REGION:-}
+      CITY: ${CITY:-}
+      DISTRICT: ${DISTRICT:-}
+      MAX_ITEMS: ${MAX_ITEMS:-50}
+    volumes:
+      - ./output:/app/output
+    restart: "no"
+
+  parser-twogis:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: parser-twogis
+    environment:
+      SOURCE: twogis
+      CATEGORY: ${CATEGORY}
+      REGION: ${REGION:-}
+      CITY: ${CITY:-}
+      DISTRICT: ${DISTRICT:-}
+      MAX_ITEMS: ${MAX_ITEMS:-50}
+    volumes:
+      - ./output:/app/output
+    restart: "no"

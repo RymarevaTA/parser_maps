@@ -1,0 +1,18 @@
+[project]
+name = "parser-maps"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Good Persom",email = "you@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "selenium (>=4.41.0,<5.0.0)",
+    "pydantic (>=2.12.5,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

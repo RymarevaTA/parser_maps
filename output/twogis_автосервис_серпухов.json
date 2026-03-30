@@ -1,0 +1,1874 @@
+{
+  "task": {
+    "source": "twogis",
+    "category": "Автосервис",
+    "location": {
+      "country": "RU",
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null
+    },
+    "max_items": 40
+  },
+  "total_found": 40,
+  "items": [
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/moscow_region/firm/70000001109740105",
+      "name": "Калибр авто",
+      "category": "Автосервис",
+      "address": "Борисово деревня, 114, д. Борисово, Серпухов городской округ, Московская область, 142207",
+      "lat": 54.911257,
+      "lon": 37.477189,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79917391301"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–21:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 1,
+      "reviews_count": 1,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Калибр авто",
+        "parsed_address": "Борисово деревня, 114, д. Борисово, Серпухов городской округ, Московская область, 142207",
+        "parsed_lat": 54.911257,
+        "parsed_lon": 37.477189,
+        "parsed_phones": [
+          "+79917391301"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–21:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 1,
+        "parsed_reviews_count": 1
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001083292189",
+      "name": "КорсГрупп Geely",
+      "category": "Автосервис",
+      "address": "Московское шоссе, 72 ст1, 1 этаж, Серпухов, Московская область, 142204",
+      "lat": 54.937347,
+      "lon": 37.406858,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+74958462762"
+      ],
+      "website": "kors-geely.ru",
+      "opening_status": "Закрыто. Откроется в 08:00",
+      "opening_hours": [
+        "Пн — Вс, 08:00–20:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 7,
+      "reviews_count": 1,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "КорсГрупп Geely",
+        "parsed_address": "Московское шоссе, 72 ст1, 1 этаж, Серпухов, Московская область, 142204",
+        "parsed_lat": 54.937347,
+        "parsed_lon": 37.406858,
+        "parsed_phones": [
+          "+74958462762"
+        ],
+        "parsed_website": "kors-geely.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 08:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 08:00–20:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 7,
+        "parsed_reviews_count": 1
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001032491019",
+      "name": "Ivanor",
+      "category": "Автосервис",
+      "address": "Московское шоссе, 84, Серпухов, Московская область, 142204",
+      "lat": 54.938936,
+      "lon": 37.40747,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+74959275904"
+      ],
+      "website": "msk.ivanor.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–21:00"
+      ],
+      "rating": 4.9,
+      "ratings_count": 27,
+      "reviews_count": 26,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Ivanor",
+        "parsed_address": "Московское шоссе, 84, Серпухов, Московская область, 142204",
+        "parsed_lat": 54.938936,
+        "parsed_lon": 37.40747,
+        "parsed_phones": [
+          "+74959275904"
+        ],
+        "parsed_website": "msk.ivanor.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–21:00"
+        ],
+        "parsed_rating": 4.9,
+        "parsed_ratings_count": 27,
+        "parsed_reviews_count": 26
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001095477411",
+      "name": "РОЛЬФ Сервис",
+      "category": "Автосервис",
+      "address": "Борисовское шоссе, 111, Серпухов, Московская область, 142207",
+      "lat": 54.911072,
+      "lon": 37.479546,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+74951727133"
+      ],
+      "website": "rolf.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–21:00"
+      ],
+      "rating": 3.8,
+      "ratings_count": 7,
+      "reviews_count": 4,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "РОЛЬФ Сервис",
+        "parsed_address": "Борисовское шоссе, 111, Серпухов, Московская область, 142207",
+        "parsed_lat": 54.911072,
+        "parsed_lon": 37.479546,
+        "parsed_phones": [
+          "+74951727133"
+        ],
+        "parsed_website": "rolf.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–21:00"
+        ],
+        "parsed_rating": 3.8,
+        "parsed_ratings_count": 7,
+        "parsed_reviews_count": 4
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/moscow/firm/70000001104324302",
+      "name": "Амон сервис",
+      "category": "Автосервис",
+      "address": "Васильевское-1 территория, 6, Серпухов городской округ, Московская область, 142277",
+      "lat": 54.999082,
+      "lon": 37.413615,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79261571884",
+        "+79055434141"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–20:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Амон сервис",
+        "parsed_address": "Васильевское-1 территория, 6, Серпухов городской округ, Московская область, 142277",
+        "parsed_lat": 54.999082,
+        "parsed_lon": 37.413615,
+        "parsed_phones": [
+          "+79261571884",
+          "+79055434141"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–20:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001089547576",
+      "name": "Кузьмич Авто",
+      "category": "Автосервис",
+      "address": "Улица Аристова, 1а, цокольный этаж, Серпухов, Московская область, 142200",
+      "lat": 54.911921,
+      "lon": 37.409785,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+78005558938"
+      ],
+      "website": "kuzmich-avto.ru/?region_id=3",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–19:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 1,
+      "reviews_count": 1,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Кузьмич Авто",
+        "parsed_address": "Улица Аристова, 1а, цокольный этаж, Серпухов, Московская область, 142200",
+        "parsed_lat": 54.911921,
+        "parsed_lon": 37.409785,
+        "parsed_phones": [
+          "+78005558938"
+        ],
+        "parsed_website": "kuzmich-avto.ru/?region_id=3",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–19:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 1,
+        "parsed_reviews_count": 1
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/moscow/firm/70000001050504067",
+      "name": "СТО Волосово",
+      "category": "Автосервис",
+      "address": "Волосово деревня, 101/1, д. Волосово, Чехов муниципальный округ, Московская область, 142321",
+      "lat": 55.064857,
+      "lon": 37.436537,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79265686670",
+        "+79055434141"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–20:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "СТО Волосово",
+        "parsed_address": "Волосово деревня, 101/1, д. Волосово, Чехов муниципальный округ, Московская область, 142321",
+        "parsed_lat": 55.064857,
+        "parsed_lon": 37.436537,
+        "parsed_phones": [
+          "+79265686670",
+          "+79055434141"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–20:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/moscow/firm/70000001053103259",
+      "name": "Поршень",
+      "category": "Автосервис",
+      "address": "Родионовка деревня, 11, д. Родионовка, Серпухов городской округ, Московская область, 142277",
+      "lat": 55.023396,
+      "lon": 37.427068,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79100001953",
+        "+79055434141"
+      ],
+      "website": "www.sto50.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–18:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Поршень",
+        "parsed_address": "Родионовка деревня, 11, д. Родионовка, Серпухов городской округ, Московская область, 142277",
+        "parsed_lat": 55.023396,
+        "parsed_lon": 37.427068,
+        "parsed_phones": [
+          "+79100001953",
+          "+79055434141"
+        ],
+        "parsed_website": "www.sto50.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–18:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/moscow/firm/70000001048654192",
+      "name": "Prosto-service",
+      "category": "Автосервис",
+      "address": "Центральная улица, 41, 1 этаж, пос. Пролетарский, Серпухов городской округ, Московская область, 142271",
+      "lat": 55.025662,
+      "lon": 37.387103,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79773263835",
+        "+79055434141"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется завтра в 09:00",
+      "opening_hours": [
+        "Вт — Вс, 09:00–20:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 1,
+      "reviews_count": 1,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Prosto-service",
+        "parsed_address": "Центральная улица, 41, 1 этаж, пос. Пролетарский, Серпухов городской округ, Московская область, 142271",
+        "parsed_lat": 55.025662,
+        "parsed_lon": 37.387103,
+        "parsed_phones": [
+          "+79773263835",
+          "+79055434141"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется завтра в 09:00",
+        "parsed_opening_hours": [
+          "Вт — Вс, 09:00–20:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 1,
+        "parsed_reviews_count": 1
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/moscow/firm/70000001064649963",
+      "name": "Автосервис",
+      "category": "Автосервис",
+      "address": "Гск Нива, Железнодорожная улица, 21д, пос. Пролетарский, Серпухов городской округ, Московская область, 142271",
+      "lat": 55.018576,
+      "lon": 37.388047,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79163556051",
+        "+79055434141"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–19:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Автосервис",
+        "parsed_address": "Гск Нива, Железнодорожная улица, 21д, пос. Пролетарский, Серпухов городской округ, Московская область, 142271",
+        "parsed_lat": 55.018576,
+        "parsed_lon": 37.388047,
+        "parsed_phones": [
+          "+79163556051",
+          "+79055434141"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–19:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001022880322",
+      "name": "Mv-servis",
+      "category": "Автосервис",
+      "address": "1-я Московская улица, 44 к15, 1 этаж, Серпухов, Московская область, 142211",
+      "lat": 54.922921,
+      "lon": 37.407793,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79639280851"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00по предварительному звонку",
+      "opening_hours": [
+        "Пн — Пт, 09:00–18:00",
+        "Суббота, 09:00–17:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 1,
+      "reviews_count": 1,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Mv-servis",
+        "parsed_address": "1-я Московская улица, 44 к15, 1 этаж, Серпухов, Московская область, 142211",
+        "parsed_lat": 54.922921,
+        "parsed_lon": 37.407793,
+        "parsed_phones": [
+          "+79639280851"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00по предварительному звонку",
+        "parsed_opening_hours": [
+          "Пн — Пт, 09:00–18:00",
+          "Суббота, 09:00–17:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 1,
+        "parsed_reviews_count": 1
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001037952539",
+      "name": "Автопрестиж",
+      "category": "Автосервис",
+      "address": "1-я Московская улица, 44а, 1 этаж, Серпухов, Московская область, 142211",
+      "lat": 54.923796,
+      "lon": 37.405611,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79299570296",
+        "+79917391301"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–20:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Автопрестиж",
+        "parsed_address": "1-я Московская улица, 44а, 1 этаж, Серпухов, Московская область, 142211",
+        "parsed_lat": 54.923796,
+        "parsed_lon": 37.405611,
+        "parsed_phones": [
+          "+79299570296",
+          "+79917391301"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–20:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001037662792",
+      "name": "Прибамбас",
+      "category": "Автосервис",
+      "address": "1-я Московская улица, 28/10 ст1, Серпухов, Московская область, 142200",
+      "lat": 54.917715,
+      "lon": 37.412502,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79250536454"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00по предварительной записи",
+      "opening_hours": [
+        "Пн — Вс, 09:00–18:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Прибамбас",
+        "parsed_address": "1-я Московская улица, 28/10 ст1, Серпухов, Московская область, 142200",
+        "parsed_lat": 54.917715,
+        "parsed_lon": 37.412502,
+        "parsed_phones": [
+          "+79250536454"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00по предварительной записи",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–18:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001037958999",
+      "name": "Arv сервис",
+      "category": "Автосервис",
+      "address": "2-я Московская улица, 15, Серпухов, Московская область, 142200",
+      "lat": 54.91116,
+      "lon": 37.421097,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79055039410",
+        "+79917391301"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00по предварительному звонку",
+      "opening_hours": [
+        "Пн — Вс, 09:00–20:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Arv сервис",
+        "parsed_address": "2-я Московская улица, 15, Серпухов, Московская область, 142200",
+        "parsed_lat": 54.91116,
+        "parsed_lon": 37.421097,
+        "parsed_phones": [
+          "+79055039410",
+          "+79917391301"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00по предварительному звонку",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–20:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001045030413",
+      "name": "Сигнал",
+      "category": "Автосервис",
+      "address": "2-я Московская улица, 15, Серпухов, Московская область, 142200",
+      "lat": 54.9111,
+      "lon": 37.421271,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79164222639",
+        "+79917391301",
+        "+78005558938"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Пт, 09:00–19:00",
+        "Сб — Вс, 10:00–18:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Сигнал",
+        "parsed_address": "2-я Московская улица, 15, Серпухов, Московская область, 142200",
+        "parsed_lat": 54.9111,
+        "parsed_lon": 37.421271,
+        "parsed_phones": [
+          "+79164222639",
+          "+79917391301",
+          "+78005558938"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Пт, 09:00–19:00",
+          "Сб — Вс, 10:00–18:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001064289898",
+      "name": "Автосервис на Северном",
+      "category": "Автосервис",
+      "address": "Северное шоссе, 2Б, 1 этаж, Серпухов, Московская область, 142214",
+      "lat": 54.942496,
+      "lon": 37.413514,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79891935330"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–19:00"
+      ],
+      "rating": 1.9,
+      "ratings_count": 4,
+      "reviews_count": 1,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Автосервис на Северном",
+        "parsed_address": "Северное шоссе, 2Б, 1 этаж, Серпухов, Московская область, 142214",
+        "parsed_lat": 54.942496,
+        "parsed_lon": 37.413514,
+        "parsed_phones": [
+          "+79891935330"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–19:00"
+        ],
+        "parsed_rating": 1.9,
+        "parsed_ratings_count": 4,
+        "parsed_reviews_count": 1
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001061230191",
+      "name": "Lion-auto",
+      "category": "Автосервис",
+      "address": "Московское шоссе, 96и, Серпухов, Московская область, 142204",
+      "lat": 54.945357,
+      "lon": 37.408735,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79299263330"
+      ],
+      "website": "lionautos.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–20:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 17,
+      "reviews_count": 1,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Lion-auto",
+        "parsed_address": "Московское шоссе, 96и, Серпухов, Московская область, 142204",
+        "parsed_lat": 54.945357,
+        "parsed_lon": 37.408735,
+        "parsed_phones": [
+          "+79299263330"
+        ],
+        "parsed_website": "lionautos.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–20:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 17,
+        "parsed_reviews_count": 1
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001056068644",
+      "name": "200 коней",
+      "category": "Автосервис",
+      "address": "Пролетарская улица, 108 ст5, 1 этаж, Серпухов, Московская область, 142201",
+      "lat": 54.921998,
+      "lon": 37.38032,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79850788518",
+        "+79917391301"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–19:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 7,
+      "reviews_count": 3,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "200 коней",
+        "parsed_address": "Пролетарская улица, 108 ст5, 1 этаж, Серпухов, Московская область, 142201",
+        "parsed_lat": 54.921998,
+        "parsed_lon": 37.38032,
+        "parsed_phones": [
+          "+79850788518",
+          "+79917391301"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–19:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 7,
+        "parsed_reviews_count": 3
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001082655042",
+      "name": "Fit service",
+      "category": "Автосервис",
+      "address": "Окское шоссе, 6, Серпухов, Московская область, 142200",
+      "lat": 54.913268,
+      "lon": 37.453078,
+      "legal_name": null,
+      "inn": null,
+      "phones": [],
+      "website": "serpukhov.fitauto.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–21:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 125,
+      "reviews_count": 123,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Fit service",
+        "parsed_address": "Окское шоссе, 6, Серпухов, Московская область, 142200",
+        "parsed_lat": 54.913268,
+        "parsed_lon": 37.453078,
+        "parsed_phones": [],
+        "parsed_website": "serpukhov.fitauto.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–21:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 125,
+        "parsed_reviews_count": 123
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001022877760",
+      "name": "Францавто",
+      "category": "Автосервис",
+      "address": "Советская улица, вл2, 1 этаж, Серпухов, Московская область, 142200",
+      "lat": 54.912469,
+      "lon": 37.408933,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79651308768",
+        "+79917391301"
+      ],
+      "website": "serp.francauto.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–19:00"
+      ],
+      "rating": 4.2,
+      "ratings_count": 6,
+      "reviews_count": 5,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Францавто",
+        "parsed_address": "Советская улица, вл2, 1 этаж, Серпухов, Московская область, 142200",
+        "parsed_lat": 54.912469,
+        "parsed_lon": 37.408933,
+        "parsed_phones": [
+          "+79651308768",
+          "+79917391301"
+        ],
+        "parsed_website": "serp.francauto.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–19:00"
+        ],
+        "parsed_rating": 4.2,
+        "parsed_ratings_count": 6,
+        "parsed_reviews_count": 5
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001094685231",
+      "name": "АвтоДент",
+      "category": "Автосервис",
+      "address": "Улица Ворошилова, вл139, Серпухов, Московская область, 142214",
+      "lat": 54.923954,
+      "lon": 37.440876,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79255204070"
+      ],
+      "website": "avtodent.com",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–19:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 8,
+      "reviews_count": 5,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "АвтоДент",
+        "parsed_address": "Улица Ворошилова, вл139, Серпухов, Московская область, 142214",
+        "parsed_lat": 54.923954,
+        "parsed_lon": 37.440876,
+        "parsed_phones": [
+          "+79255204070"
+        ],
+        "parsed_website": "avtodent.com",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–19:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 8,
+        "parsed_reviews_count": 5
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001022879553",
+      "name": "Авто-Олимп",
+      "category": "Автосервис",
+      "address": "Борисовское шоссе, 41а, 1 этаж, Серпухов, Московская область, 142207",
+      "lat": 54.914543,
+      "lon": 37.446752,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79045671270"
+      ],
+      "website": "avto-olimp-auto.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–20:00"
+      ],
+      "rating": 4.4,
+      "ratings_count": 22,
+      "reviews_count": 21,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Авто-Олимп",
+        "parsed_address": "Борисовское шоссе, 41а, 1 этаж, Серпухов, Московская область, 142207",
+        "parsed_lat": 54.914543,
+        "parsed_lon": 37.446752,
+        "parsed_phones": [
+          "+79045671270"
+        ],
+        "parsed_website": "avto-olimp-auto.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–20:00"
+        ],
+        "parsed_rating": 4.4,
+        "parsed_ratings_count": 22,
+        "parsed_reviews_count": 21
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001022878087",
+      "name": "Форсаж",
+      "category": "Автосервис",
+      "address": "Борисовское шоссе, 117а, 1 этаж, Серпухов, Московская область, 142207",
+      "lat": 54.912385,
+      "lon": 37.464127,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79652584696"
+      ],
+      "website": "forsage-servis.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–21:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 3,
+      "reviews_count": 1,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Форсаж",
+        "parsed_address": "Борисовское шоссе, 117а, 1 этаж, Серпухов, Московская область, 142207",
+        "parsed_lat": 54.912385,
+        "parsed_lon": 37.464127,
+        "parsed_phones": [
+          "+79652584696"
+        ],
+        "parsed_website": "forsage-servis.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–21:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 3,
+        "parsed_reviews_count": 1
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001047939082",
+      "name": "Берег-Авто",
+      "category": "Автосервис",
+      "address": "Северное шоссе, 4 ст1, 1 этаж, Серпухов, Московская область, 142214",
+      "lat": 54.941301,
+      "lon": 37.416507,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79099679348"
+      ],
+      "website": "bereg-avto.1c-umi.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–20:00"
+      ],
+      "rating": 3.6,
+      "ratings_count": 9,
+      "reviews_count": 6,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Берег-Авто",
+        "parsed_address": "Северное шоссе, 4 ст1, 1 этаж, Серпухов, Московская область, 142214",
+        "parsed_lat": 54.941301,
+        "parsed_lon": 37.416507,
+        "parsed_phones": [
+          "+79099679348"
+        ],
+        "parsed_website": "bereg-avto.1c-umi.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–20:00"
+        ],
+        "parsed_rating": 3.6,
+        "parsed_ratings_count": 9,
+        "parsed_reviews_count": 6
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001048414961",
+      "name": "Грушсервис",
+      "category": "Автосервис",
+      "address": "Окское шоссе, 4, Серпухов, Московская область, 142200",
+      "lat": 54.915921,
+      "lon": 37.454199,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79152184007"
+      ],
+      "website": "grushservice.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–20:00"
+      ],
+      "rating": 3.8,
+      "ratings_count": 5,
+      "reviews_count": 3,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Грушсервис",
+        "parsed_address": "Окское шоссе, 4, Серпухов, Московская область, 142200",
+        "parsed_lat": 54.915921,
+        "parsed_lon": 37.454199,
+        "parsed_phones": [
+          "+79152184007"
+        ],
+        "parsed_website": "grushservice.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–20:00"
+        ],
+        "parsed_rating": 3.8,
+        "parsed_ratings_count": 5,
+        "parsed_reviews_count": 3
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001095341759",
+      "name": "Авто voskhod",
+      "category": "Автосервис",
+      "address": "Западная улица, 16а, Серпухов, Московская область, 142201",
+      "lat": 54.925257,
+      "lon": 37.364106,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79263726843"
+      ],
+      "website": "voskhod-wood.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–19:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Авто voskhod",
+        "parsed_address": "Западная улица, 16а, Серпухов, Московская область, 142201",
+        "parsed_lat": 54.925257,
+        "parsed_lon": 37.364106,
+        "parsed_phones": [
+          "+79263726843"
+        ],
+        "parsed_website": "voskhod-wood.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–19:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001022868668",
+      "name": "АвтоТехИнвест",
+      "category": "Автосервис",
+      "address": "Улица Пушкина, 43а, Серпухов, Московская область, 142211",
+      "lat": 54.93181,
+      "lon": 37.39317,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+74955753595"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–20:00"
+      ],
+      "rating": 4.4,
+      "ratings_count": 10,
+      "reviews_count": 7,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "АвтоТехИнвест",
+        "parsed_address": "Улица Пушкина, 43а, Серпухов, Московская область, 142211",
+        "parsed_lat": 54.93181,
+        "parsed_lon": 37.39317,
+        "parsed_phones": [
+          "+74955753595"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–20:00"
+        ],
+        "parsed_rating": 4.4,
+        "parsed_ratings_count": 10,
+        "parsed_reviews_count": 7
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001103717603",
+      "name": "AutoStart",
+      "category": "Автосервис",
+      "address": "2-й Полевой переулок, 16, Серпухов, Московская область, 142206",
+      "lat": 54.900775,
+      "lon": 37.439966,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79917150282",
+        "+79917391301",
+        "+78005558938"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 10:00",
+      "opening_hours": [
+        "Пн — Вс, 10:00–20:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 6,
+      "reviews_count": 6,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "AutoStart",
+        "parsed_address": "2-й Полевой переулок, 16, Серпухов, Московская область, 142206",
+        "parsed_lat": 54.900775,
+        "parsed_lon": 37.439966,
+        "parsed_phones": [
+          "+79917150282",
+          "+79917391301",
+          "+78005558938"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 10:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 10:00–20:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 6,
+        "parsed_reviews_count": 6
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001050141566",
+      "name": "Remark auto",
+      "category": "Автосервис",
+      "address": "Северное шоссе, 4 ст1, 2 этаж, Серпухов, Московская область, 142214",
+      "lat": 54.941004,
+      "lon": 37.41652,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79851918290",
+        "+79917391301"
+      ],
+      "website": "remark-auto.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–20:00"
+      ],
+      "rating": 3.1,
+      "ratings_count": 4,
+      "reviews_count": 2,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Remark auto",
+        "parsed_address": "Северное шоссе, 4 ст1, 2 этаж, Серпухов, Московская область, 142214",
+        "parsed_lat": 54.941004,
+        "parsed_lon": 37.41652,
+        "parsed_phones": [
+          "+79851918290",
+          "+79917391301"
+        ],
+        "parsed_website": "remark-auto.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–20:00"
+        ],
+        "parsed_rating": 3.1,
+        "parsed_ratings_count": 4,
+        "parsed_reviews_count": 2
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001100683695",
+      "name": "Автокантри",
+      "category": "Автосервис",
+      "address": "Северное шоссе, 98, Серпухов, Московская область, 142204",
+      "lat": 54.943299,
+      "lon": 37.409158,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79652526776",
+        "+79917391301"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Пт, 09:00–19:00",
+        "Суббота, 09:00–15:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Автокантри",
+        "parsed_address": "Северное шоссе, 98, Серпухов, Московская область, 142204",
+        "parsed_lat": 54.943299,
+        "parsed_lon": 37.409158,
+        "parsed_phones": [
+          "+79652526776",
+          "+79917391301"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Пт, 09:00–19:00",
+          "Суббота, 09:00–15:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001023462449",
+      "name": "Mersedes+",
+      "category": "Автосервис",
+      "address": "Улица Ворошилова, вл251, Серпухов, Московская область, 142214",
+      "lat": 54.937686,
+      "lon": 37.447547,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79099678535",
+        "+79917391301",
+        "+78005558938"
+      ],
+      "website": "mercedes-plus.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Сб, 09:00–20:00",
+        "Воскресенье, 10:00–18:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 1,
+      "reviews_count": 1,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Mersedes+",
+        "parsed_address": "Улица Ворошилова, вл251, Серпухов, Московская область, 142214",
+        "parsed_lat": 54.937686,
+        "parsed_lon": 37.447547,
+        "parsed_phones": [
+          "+79099678535",
+          "+79917391301",
+          "+78005558938"
+        ],
+        "parsed_website": "mercedes-plus.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Сб, 09:00–20:00",
+          "Воскресенье, 10:00–18:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 1,
+        "parsed_reviews_count": 1
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001061235239",
+      "name": "Логан+",
+      "category": "Автосервис",
+      "address": "Окское шоссе, 1а, Серпухов, Московская область, 142200",
+      "lat": 54.913536,
+      "lon": 37.45368,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79263268126",
+        "+78005558938",
+        "+79917391301"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–18:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Логан+",
+        "parsed_address": "Окское шоссе, 1а, Серпухов, Московская область, 142200",
+        "parsed_lat": 54.913536,
+        "parsed_lon": 37.45368,
+        "parsed_phones": [
+          "+79263268126",
+          "+78005558938",
+          "+79917391301"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–18:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001110824219",
+      "name": "Арп-автореспро",
+      "category": "Автосервис",
+      "address": "Улица Дзержинского, 3, Серпухов, Московская область, 142205",
+      "lat": 54.934631,
+      "lon": 37.4552,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79911732418",
+        "+79917391301",
+        "+78005558938"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 10:00",
+      "opening_hours": [
+        "Пн — Вс, 10:00–18:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Арп-автореспро",
+        "parsed_address": "Улица Дзержинского, 3, Серпухов, Московская область, 142205",
+        "parsed_lat": 54.934631,
+        "parsed_lon": 37.4552,
+        "parsed_phones": [
+          "+79911732418",
+          "+79917391301",
+          "+78005558938"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 10:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 10:00–18:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001022881703",
+      "name": "Serp-motors",
+      "category": "Автосервис",
+      "address": "Советская улица, 2 ст1, Серпухов, Московская область, 142200",
+      "lat": 54.912964,
+      "lon": 37.408797,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79153597717",
+        "+79917391301",
+        "+78005558938"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 10:00",
+      "opening_hours": [
+        "Пн — Пт, 10:00–19:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Serp-motors",
+        "parsed_address": "Советская улица, 2 ст1, Серпухов, Московская область, 142200",
+        "parsed_lat": 54.912964,
+        "parsed_lon": 37.408797,
+        "parsed_phones": [
+          "+79153597717",
+          "+79917391301",
+          "+78005558938"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 10:00",
+        "parsed_opening_hours": [
+          "Пн — Пт, 10:00–19:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001050664817",
+      "name": "Свой сервис",
+      "category": "Автосервис",
+      "address": "Тульская улица, 1 к2, Серпухов, Московская область, 142211",
+      "lat": 54.914247,
+      "lon": 37.404412,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79045671193"
+      ],
+      "website": "svoj-servis-auto.ru",
+      "opening_status": "Закрыто. Откроется в 09:00по предварительной записи",
+      "opening_hours": [
+        "Пн — Вс, 09:00–19:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 1,
+      "reviews_count": 1,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Свой сервис",
+        "parsed_address": "Тульская улица, 1 к2, Серпухов, Московская область, 142211",
+        "parsed_lat": 54.914247,
+        "parsed_lon": 37.404412,
+        "parsed_phones": [
+          "+79045671193"
+        ],
+        "parsed_website": "svoj-servis-auto.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00по предварительной записи",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–19:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 1,
+        "parsed_reviews_count": 1
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001046470636",
+      "name": "Ремзона",
+      "category": "Автосервис",
+      "address": "Улица Ворошилова, 1, 1 этаж, Серпухов, Московская область, 142200",
+      "lat": 54.912766,
+      "lon": 37.409776,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79855085148"
+      ],
+      "website": "serpremzona.ru",
+      "opening_status": "Закрыто. Откроется в 10:00по предварительной записи",
+      "opening_hours": [
+        "Пн — Вс, 10:00–19:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 1,
+      "reviews_count": 1,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Ремзона",
+        "parsed_address": "Улица Ворошилова, 1, 1 этаж, Серпухов, Московская область, 142200",
+        "parsed_lat": 54.912766,
+        "parsed_lon": 37.409776,
+        "parsed_phones": [
+          "+79855085148"
+        ],
+        "parsed_website": "serpremzona.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 10:00по предварительной записи",
+        "parsed_opening_hours": [
+          "Пн — Вс, 10:00–19:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 1,
+        "parsed_reviews_count": 1
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001063216716",
+      "name": "Аквариум",
+      "category": "Автосервис",
+      "address": "Улица Коншиных, 108, 2 этаж, Серпухов, Московская область, 142201",
+      "lat": 54.922146,
+      "lon": 37.38154,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79165550545"
+      ],
+      "website": "www.aqauto.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–21:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 8,
+      "reviews_count": 4,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Аквариум",
+        "parsed_address": "Улица Коншиных, 108, 2 этаж, Серпухов, Московская область, 142201",
+        "parsed_lat": 54.922146,
+        "parsed_lon": 37.38154,
+        "parsed_phones": [
+          "+79165550545"
+        ],
+        "parsed_website": "www.aqauto.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–21:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 8,
+        "parsed_reviews_count": 4
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001053103057",
+      "name": "Авто-доктор",
+      "category": "Автосервис",
+      "address": "Северное шоссе, 4 ст1, 1 этаж; слева от автоцентра Берег-Авто, Серпухов, Московская область, 142214",
+      "lat": 54.941404,
+      "lon": 37.416502,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79689301834"
+      ],
+      "website": null,
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Пт, 09:00–18:00",
+        "Суббота, 10:00–15:00"
+      ],
+      "rating": 5.0,
+      "ratings_count": 3,
+      "reviews_count": 2,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Авто-доктор",
+        "parsed_address": "Северное шоссе, 4 ст1, 1 этаж; слева от автоцентра Берег-Авто, Серпухов, Московская область, 142214",
+        "parsed_lat": 54.941404,
+        "parsed_lon": 37.416502,
+        "parsed_phones": [
+          "+79689301834"
+        ],
+        "parsed_website": null,
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Пт, 09:00–18:00",
+          "Суббота, 10:00–15:00"
+        ],
+        "parsed_rating": 5.0,
+        "parsed_ratings_count": 3,
+        "parsed_reviews_count": 2
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001045390301",
+      "name": "Autocosmetolog",
+      "category": "Автосервис",
+      "address": "5-я Борисовская улица, 16, 1 этаж, Серпухов, Московская область, 142207",
+      "lat": 54.917517,
+      "lon": 37.434707,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79269327655",
+        "+79917391301"
+      ],
+      "website": "autocosmetolog.ru",
+      "opening_status": "Закрыто. Откроется в 10:00",
+      "opening_hours": [
+        "Пн — Сб, 10:00–19:00"
+      ],
+      "rating": null,
+      "ratings_count": null,
+      "reviews_count": null,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Autocosmetolog",
+        "parsed_address": "5-я Борисовская улица, 16, 1 этаж, Серпухов, Московская область, 142207",
+        "parsed_lat": 54.917517,
+        "parsed_lon": 37.434707,
+        "parsed_phones": [
+          "+79269327655",
+          "+79917391301"
+        ],
+        "parsed_website": "autocosmetolog.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 10:00",
+        "parsed_opening_hours": [
+          "Пн — Сб, 10:00–19:00"
+        ],
+        "parsed_rating": null,
+        "parsed_ratings_count": null,
+        "parsed_reviews_count": null
+      }
+    },
+    {
+      "source": "twogis",
+      "source_place_id": null,
+      "url": "https://2gis.ru/serpuhov/firm/70000001037997191",
+      "name": "Asia mix",
+      "category": "Автосервис",
+      "address": "Советская улица, 2а, 1 этаж, Серпухов, Московская область, 142200",
+      "lat": 54.912925,
+      "lon": 37.408465,
+      "legal_name": null,
+      "inn": null,
+      "phones": [
+        "+79651871687",
+        "+79917391301",
+        "+78005558938"
+      ],
+      "website": "asia-mix.ru",
+      "opening_status": "Закрыто. Откроется в 09:00",
+      "opening_hours": [
+        "Пн — Вс, 09:00–19:00"
+      ],
+      "rating": 3.7,
+      "ratings_count": 6,
+      "reviews_count": 3,
+      "categories": [],
+      "region": "Московская область",
+      "city": "Серпухов",
+      "district": null,
+      "raw_payload": {
+        "stage": "org_page",
+        "parsed_name": "Asia mix",
+        "parsed_address": "Советская улица, 2а, 1 этаж, Серпухов, Московская область, 142200",
+        "parsed_lat": 54.912925,
+        "parsed_lon": 37.408465,
+        "parsed_phones": [
+          "+79651871687",
+          "+79917391301",
+          "+78005558938"
+        ],
+        "parsed_website": "asia-mix.ru",
+        "parsed_opening_status": "Закрыто. Откроется в 09:00",
+        "parsed_opening_hours": [
+          "Пн — Вс, 09:00–19:00"
+        ],
+        "parsed_rating": 3.7,
+        "parsed_ratings_count": 6,
+        "parsed_reviews_count": 3
+      }
+    }
+  ]
+}
